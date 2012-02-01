@@ -12,7 +12,7 @@ Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir v
 
 ## API-Funktionen
 
-n/a
+* [API-Keys abrufen](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Zugriff-auf-API-Keys)
 
 ## Authentifizierung
 
