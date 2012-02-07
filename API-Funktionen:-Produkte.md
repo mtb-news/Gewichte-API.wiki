@@ -60,8 +60,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 {
     "status": "ERROR",
     "messages": {
-        "category": "Bitte eine gültige Kategorie angeben",
-        "weight_claimed": "Bitte Fließkommazahl angeben",
+        "category": "Bitte eine gueltige Kategorie angeben",
+        "weight_claimed": "Bitte Fliesskommazahl angeben",
     },
     "data": null
 }
