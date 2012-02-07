@@ -1,7 +1,6 @@
 # API Funktionen: Kategorien
 
 * Kategoriebaum abrufen
-* Kategorieliste abrufen
 
 ## Kategoriebaum abrufen
 
