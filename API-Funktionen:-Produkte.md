@@ -106,14 +106,14 @@ Im Response wird die Produkt-ID des erzeugten Eintrags geliefert.
 }
 ```
 
-Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR` und in ***messages*** eine Liste der Fehler. Beispiel:
+Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR`, in ***messages*** findet sich ein Array-Eintrag `ERR_INVALID_FIELDS` und in ***data*** eine detaillierte Liste der fehlerhaften Felder. Beispiel:
 
 ```javascript
 {
     "status": "ERROR",
-    "messages": {
+    "messages": ["ERR_INVALID_FIELDS"],
+    "data": {
         "weight_claimed": "Bitte Fliesskommazahl angeben",
-    },
-    "data": null
+    }
 }
 ```
