@@ -24,7 +24,7 @@
                 "can_contain_products": false, 
                 "counter_products": 0,
                 "counter_images": 0
-                "children" : 
+                "subcategories" : 
                 {
                     "id": "2", 
                     "title": "Full-Suspension",
