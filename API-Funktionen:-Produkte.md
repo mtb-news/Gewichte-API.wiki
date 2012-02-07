@@ -27,16 +27,16 @@
 
 Gültige Werte:
 
-* ***category***: eine gültige Kategorie-ID
-* ***manufacturer***: eine gültige Hersteller-ID
-* ***name***: Name des Produkts (ohne Herstellername)
+* ***category***: eine gültige Kategorie-ID (Pflicht)
+* ***manufacturer***: eine gültige Hersteller-ID (Pflicht)
+* ***name***: Name des Produkts (ohne Herstellername, Pflicht)
 * ***size***: Die Größe, zum Beispiel 27,2 mm (Sattelstützen), XL (Rahmen), 11-32 (Ritzelpaket) usw. (optional)
-* ***year***: das Modelljahr, z. B. 2012 oder 2007
-* ***weight_claimed***: Herstellerangabe des Gewichts in Gramm, z. B. 235.5 (nur Zahl)
-* ***weight_real***: Das gemessene Gewicht in Gramm, z. B. 230.8 (nur Zahl)
-* ***comment***: Freitext-Beschreibungsfeld
-* ***link***: Homepage des Produkts
-* ***photo***: Bilddaten, Base64-codiert
+* ***year***: das Modelljahr, z. B. 2012 oder 2007 (Pflicht)
+* ***weight_claimed***: Herstellerangabe des Gewichts in Gramm, z. B. 235.5 (nur Zahl, optional)
+* ***weight_real***: Das gemessene Gewicht in Gramm, z. B. 230.8 (nur Zahl, Pflicht)
+* ***comment***: Freitext-Beschreibungsfeld (optional)
+* ***link***: Homepage des Produkts (optional)
+* ***photo***: Bilddaten, Base64-codiert (Pflicht)
 
 ### Beispielausgabe
 
