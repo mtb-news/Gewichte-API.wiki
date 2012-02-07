@@ -30,7 +30,8 @@
                         "title": "Full-Suspension",
                         "can_contain_products": true, 
                         "counter_products": 12, 
-                        "counter_images": 15
+                        "counter_images": 15,
+                        "subcategories" : []
                     },
                     ...
                 ]
