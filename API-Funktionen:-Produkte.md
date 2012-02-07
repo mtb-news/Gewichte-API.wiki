@@ -28,7 +28,7 @@
 
 Gültige Werte:
 
-* ***category***: eine gültige Kategorie-ID (Pflicht)
+* ***category***: eine gültige Kategorie-ID (Pflicht), muss im [Kategoriebaum](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Kategorien) enthalten sein und dort bei `can_contain_products` den Wert `true` enthalten
 * ***manufacturer***: eine gültige Hersteller-ID (Pflicht)
 * ***name***: Name des Produkts (ohne Herstellername, Pflicht)
 * ***size***: Die Größe, zum Beispiel 27,2 mm (Sattelstützen), XL (Rahmen), 11-32 (Ritzelpaket) usw. (optional)
