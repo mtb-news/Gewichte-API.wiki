@@ -1,10 +1,15 @@
 # API Funktionen: Kategorien
 
-## Kategorieliste abrufen
+* Kategoriebaum abrufen
+* Kategorieliste abrufen
+
+## Kategoriebaum abrufen
+
+Mit dieser Funktion wird der gesamte Kategoriebaum erzeugt.
 
 ### URL
 
-`/api/v1/categories/list.json`
+`/api/v1/categories/tree.json`
 
 ### GET-Parameter
 
