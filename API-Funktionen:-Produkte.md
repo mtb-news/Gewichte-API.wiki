@@ -36,7 +36,7 @@ Gültige Werte:
 * ***weight_real***: Das gemessene Gewicht in Gramm, z. B. 230.8 (nur Zahl, Pflicht)
 * ***comment***: Freitext-Beschreibungsfeld (optional)
 * ***link***: Homepage des Produkts (optional)
-* ***photo***: Bilddaten, Base64-codiert (Pflicht)
+* ***photo***: Bilddaten, JPG, [Base64](http://en.wikipedia.org/wiki/Base64)-codiert (Pflicht)
 
 ### Beispielausgabe
 
