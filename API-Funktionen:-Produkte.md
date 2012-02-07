@@ -1,8 +1,9 @@
 # API Funktionen: Produkte
 
-* Produkt/Messung hochladen
+* Neues Produkt hochladen
+* Bild zu vorhandenem Produkt hochladen
 
-## Produkt/Messung hochladen
+## Neues Produkt hochladen
 
 ### URL
 
@@ -61,6 +62,56 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
     "status": "ERROR",
     "messages": {
         "category": "Bitte eine gueltige Kategorie angeben",
+        "weight_claimed": "Bitte Fliesskommazahl angeben",
+    },
+    "data": null
+}
+```
+
+## Bild zu vorhandenem Produkt hochladen
+
+### URL
+
+`/api/v1/images/add.json`
+
+### POST-Daten
+
+```javascript
+{
+    "product": "137",
+    "weight_real" : 59.6,
+    "photo" : "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQ (...) c+/55WWvft0k+6fbp3Z//9k="
+}
+```
+
+Gültige Werte:
+
+* ***product***: eine gültige Kategorie-ID (Pflicht)
+* ***weight_real***: Das gemessene Gewicht in Gramm, z. B. 230.8 (nur Zahl, Pflicht)
+* ***photo***: Bilddaten, JPG, [Base64](http://en.wikipedia.org/wiki/Base64)-codiert (Pflicht)
+
+### Beispielausgabe
+
+Im Response wird die Produkt-ID des erzeugten Eintrags geliefert.
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "product": {
+            "id": 2462383
+        }
+    }
+}
+```
+
+Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR` und in ***messages*** eine Liste der Fehler. Beispiel:
+
+```javascript
+{
+    "status": "ERROR",
+    "messages": {
         "weight_claimed": "Bitte Fliesskommazahl angeben",
     },
     "data": null
