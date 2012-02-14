@@ -53,11 +53,16 @@ n/a
                     },
                     "weight" : 59.6,
                     "urls" : {
-                        "micro" : "http://gewichte.mtb-news.de/img/yyy/micro_image.jpg"
-                        "thumb" : "http://gewichte.mtb-news.de/img/yyy/thumb_image.jpg"
-                        "medium" : "http://gewichte.mtb-news.de/img/yyy/medium_image.jpg"
-                        "large" : "http://gewichte.mtb-news.de/img/yyy/large_image.jpg"
-                        "original" : "http://gewichte.mtb-news.de/img/yyy/original_image.jpg"
+                        "micro" : {
+                            "url" : "http://gewichte.mtb-news.de/img/yyy/micro_image.jpg",
+                            "width" : 50,
+                            "height" : 50
+                        }
+                        "thumb" : {
+                            "url" : "http://gewichte.mtb-news.de/img/yyy/thumb_image.jpg",
+                            "width" : ...
+                        },
+                        ...
                     }
                 },
                 ...
