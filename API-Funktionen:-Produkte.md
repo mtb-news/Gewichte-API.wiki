@@ -1,8 +1,71 @@
 # API Funktionen: Produkte
 
+* Produktdetails abrufen
 * Neues Produkt hochladen
 * Bild zu vorhandenem Produkt hochladen
 
+## Produktdetails abrufen
+
+### URL
+
+`/api/v1/products/get/<ID>.json`
+
+* `ID`: Produkt-ID, z. B. `2437`
+
+### GET-Parameter
+
+n/a
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "product" : {
+            "id" : 2437,
+            "category" : {
+                "id" : "13",
+                "title": "Kettenblatt",
+            },
+            "manufacturer" : {
+                "id" : "388",
+                "name" : "Specialites TA",
+            },
+            "user" : {
+                "id" : 257,
+                "name" : "rik",
+            },
+            "name" : "C116",
+            "size" : "44Z, 146 mm",
+            "year" : "2007",
+            "weight_claimed" : 63.0,
+            "weight_average" : 59.6,
+            "comment" : "Weitere Informationen zum Produkt (optional)",
+            "link" : "http://www.specialites-ta.com/plateau-c116.html",
+            "images" : [
+                {
+                    "id" : 2600,
+                    "user" : {
+                        "id" : 257,
+                        "name" : "rik",
+                    },
+                    "weight" : 59.6,
+                    "urls" : {
+                        "micro" : "http://gewichte.mtb-news.de/img/yyy/micro_image.jpg"
+                        "thumb" : "http://gewichte.mtb-news.de/img/yyy/thumb_image.jpg"
+                        "medium" : "http://gewichte.mtb-news.de/img/yyy/medium_image.jpg"
+                        "large" : "http://gewichte.mtb-news.de/img/yyy/large_image.jpg"
+                        "original" : "http://gewichte.mtb-news.de/img/yyy/original_image.jpg"
+                    }
+                },
+                ...
+            ]
+        }
+    }
+}
+```
 ## Neues Produkt hochladen
 
 ### URL
