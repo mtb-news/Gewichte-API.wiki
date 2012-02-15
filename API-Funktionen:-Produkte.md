@@ -86,7 +86,7 @@ Produkte können als Liste abgerufen werden. Es gibt verschiedene Produktlisten:
 * `/api/v1/products/category/<ID>.json`
 * `/api/v1/products/manufacturer/<ID>.json`
 * `/api/v1/products/user/<ID>.json`
-* `/api/v1/products/all.json`			
+* ***TODO:*** `/api/v1/products/all.json`			
 
 Hierbei muss `<ID>` durch die jeweilige ID ersetzt werden.
 	
