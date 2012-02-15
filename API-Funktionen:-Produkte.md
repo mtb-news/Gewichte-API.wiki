@@ -116,7 +116,7 @@ Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategori
                         "id": "75", 
                         "title": "Flasche"
                     }, 
-                    "comment": "Konisch geformt, mit tune \"Wassertr\u00e4ger\" (=FlaHa) kompatibel.", 
+                    "comment": "Konisch geformt, mit tune Wasserträger (=FlaHa) kompatibel.", 
                     "id": "1127", 
                     "images": [
                         {
