@@ -1,6 +1,7 @@
 # API Funktionen: Produkte
 
 * Produktdetails abrufen
+* Produkte abrufen
 * Neues Produkt hochladen
 * Bild zu vorhandenem Produkt hochladen
 
@@ -71,6 +72,105 @@ n/a
     }
 }
 ```
+## Produkte abrufen
+
+Produkte können als Liste abgerufen werden. Es gibt verschiedene Produktlisten:
+
+* Produkte einer Kategorie
+* Produkte eines Herstellers
+* Produkte die ein Benutzer angelegt hat
+* alle Produkte
+
+### URLs
+
+* `/api/v1/products/category/<ID>.json`
+* `/api/v1/products/manufacturer/<ID>.json`
+* `/api/v1/products/user/<ID>.json`
+* `/api/v1/products/all.json`			
+
+Hierbei muss `<ID>` durch die jeweilige ID ersetzt werden.
+	
+### GET-Parameter
+
+n/a
+
+***TODO:*** Paginierung (Limit, Offset)
+
+### Beispielausgabe
+
+Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategorie" und "Benutzer" zwei Einträge: zum einen die Produktliste, zum anderen den Datensatz der die jeweilige Liste definiert (also die Kategorie-, Hersteller- oder Benutzerdaten). Das folgende Beispiel enthält die Kategoriedaten. Für die Liste aller Produkte enthält das `data`-Segment als einzigen Eintrag nur die Produktliste.
+
+```javascript
+{
+    "status": "OK"
+    "messages": [], 
+    "data": {
+        "category": {
+            "id": "75", 
+            "title": "Flasche"
+        }, 
+        "products": [
+            {
+                "product": {
+                    "category": {
+                        "id": "75", 
+                        "title": "Flasche"
+                    }, 
+                    "comment": "Konisch geformt, mit tune \"Wassertr\u00e4ger\" (=FlaHa) kompatibel.", 
+                    "id": "1127", 
+                    "images": [
+                        {
+                            "id": "1313", 
+                            "urls": {
+                                "large": {
+                                    "height": 505, 
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/large_tune_750ml_WaFla.JPG", 
+                                    "width": 600
+                                }, 
+                                "medium": {
+                                    "height": 421, 
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/medium_tune_750ml_WaFla.JPG", 
+                                    "width": 500
+                                }, 
+                                "micro": {
+                                    "height": 84, 
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/micro_tune_750ml_WaFla.JPG", 
+                                    "width": 100
+                                }, 
+                                "thumb": {
+                                    "height": 168, 
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/thumb_tune_750ml_WaFla.JPG", 
+                                    "width": 200
+                                }
+                            }, 
+                            "user": {
+                                "id": "195652", 
+                                "name": "Fujisan"
+                            }, 
+                            "weight": "90.50"
+                        }
+                    ], 
+                    "link": "http://www.tune.de/", 
+                    "manufacturer": {
+                        "id": "345", 
+                        "name": "Tune"
+                    }, 
+                    "name": "Wasserflasche", 
+                    "size": "750ml", 
+                    "user": {
+                        "id": "195652", 
+                        "name": "Fujisan"
+                    }, 
+                    "weight_average": "90.50", 
+                    "weight_claimed": "94.00", 
+                    "year": "2009"
+                }
+            }
+        ]
+    }, 
+}
+```
+
 ## Neues Produkt hochladen
 
 ### URL
