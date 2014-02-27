@@ -26,6 +26,7 @@ n/a
     "data": {
         "product" : {
             "id" : 2437,
+            "url" : "http://gewichte.mtb-news.de/product-969/specialites-ta-kettenblatt-c116",
             "category" : {
                 "id" : "13",
                 "title": "Kettenblatt",
@@ -113,11 +114,12 @@ Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategori
             {
                 "product": {
                     "category": {
-                        "id": "75", 
+                        "id": "75",
                         "title": "Flasche"
-                    }, 
-                    "comment": "Konisch geformt, mit tune Wassertraeger (=FlaHa) kompatibel.", 
-                    "id": "1127", 
+                    },
+                    "comment": "Konisch geformt, mit tune Wassertraeger (=FlaHa) kompatibel.",
+                    "id": "1127",
+                    "url": "http://gewichte.mtb-news.de/product-1127/tune-flasche-wasserflasche",
                     "images": [
                         {
                             "id": "1313", 
