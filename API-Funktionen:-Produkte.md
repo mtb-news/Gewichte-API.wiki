@@ -256,7 +256,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 Gültige Werte:
 
-* ***product***: eine gültige Kategorie-ID (Pflicht)
+* ***product***: eine gültige Produkt-ID (Pflicht)
 * ***weight_real***: Das gemessene Gewicht in Gramm, z. B. 230.8 (nur Zahl, Pflicht)
 * ***photo***: Bilddaten, JPG, [Base64](http://en.wikipedia.org/wiki/Base64)-codiert (Pflicht)
 
