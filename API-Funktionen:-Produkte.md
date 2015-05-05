@@ -29,15 +29,18 @@ n/a
             "url" : "http://gewichte.mtb-news.de/product-969/specialites-ta-kettenblatt-c116",
             "category" : {
                 "id" : "13",
-                "title": "Kettenblatt",
+                "title" : "Kettenblatt",
+                "url" : "http://gewichte.mtb-news.de/category-13/kettenblatt"
             },
             "manufacturer" : {
                 "id" : "388",
                 "name" : "Specialites TA",
+                "url" : "http://gewichte.mtb-news.de/manufacturer-388/specialites-ta"
             },
             "user" : {
                 "id" : 257,
                 "name" : "rik",
+                "url" : "http://gewichte.mtb-news.de/user/257"
             },
             "name" : "C116",
             "size" : "44Z, 146 mm",
