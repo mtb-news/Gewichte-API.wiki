@@ -6,7 +6,7 @@ Es ist damit möglich, Daten aus der der Gewichtsdatenbank auszulesen und neue E
 
 ## Projekte welche die API-Funktionen nutzen
 
-n/a
+* *[Teileliste](https://www.mtb-news.de/forum/t/teileliste.862077/)* Desktopanwendung
 
 Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir verlinken euch hier!
 
