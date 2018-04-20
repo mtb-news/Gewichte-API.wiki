@@ -19,7 +19,7 @@ n/a
 
 ### Beispielausgabe
 
-```javascript
+```json
 {
     "status": "OK",
     "messages": [],
@@ -104,7 +104,7 @@ n/a
 
 Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategorie" und "Benutzer" zwei Einträge: zum einen die Produktliste, zum anderen den Datensatz der die jeweilige Liste definiert (also die Kategorie-, Hersteller- oder Benutzerdaten). Das folgende Beispiel enthält die Kategoriedaten. Für die Liste aller Produkte enthält das `data`-Segment als einzigen Eintrag nur die Produktliste.
 
-```javascript
+```json
 {
     "status": "OK"
     "messages": [], 
@@ -184,7 +184,7 @@ Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategori
 
 ### POST-Daten
 
-```javascript
+```json
 {
     "category": "13",
     "manufacturer": "388",
@@ -214,23 +214,68 @@ Gültige Werte:
 
 ### Beispielausgabe
 
-Im Response wird die ID des erzeugten Eintrags geliefert.
+Im Response wird der komplette Datensatz des erzeugten Eintrags geliefert (wie bei „Produktdetails abrufen“)
 
-```javascript
+```json
 {
     "status": "OK",
     "messages": [],
     "data": {
-        "product": {
-            "id": 2462383
+        "product" : {
+            "id" : 99999,
+            "url" : "http://gewichte.mtb-news.de/product-99999/specialites-ta-kettenblatt-c116",
+            "category" : {
+                "id" : "13",
+                "title" : "Kettenblatt",
+                "url" : "http://gewichte.mtb-news.de/category-13/kettenblatt"
+            },
+            "manufacturer" : {
+                "id" : "388",
+                "name" : "Specialites TA",
+                "url" : "http://gewichte.mtb-news.de/manufacturer-388/specialites-ta"
+            },
+            "user" : {
+                "id" : 257,
+                "name" : "rik",
+                "url" : "http://gewichte.mtb-news.de/user/257"
+            },
+            "name" : "C116",
+            "size" : "44Z, 146 mm",
+            "year" : "2007",
+            "weight_claimed" : 63.0,
+            "weight_average" : 59.6,
+            "comment" : "Weitere Informationen zum Produkt (optional)",
+            "link" : "http://www.specialites-ta.com/plateau-c116.html",
+            "images" : [
+                {
+                    "id" : 2600,
+                    "user" : {
+                        "id" : 257,
+                        "name" : "rik",
+                    },
+                    "weight" : 59.6,
+                    "urls" : {
+                        "micro" : {
+                            "url" : "http://gewichte.mtb-news.de/img/yyy/micro_image.jpg",
+                            "width" : 50,
+                            "height" : 50
+                        }
+                        "thumb" : {
+                            "url" : "http://gewichte.mtb-news.de/img/yyy/thumb_image.jpg",
+                            "width" : ...
+                        },
+                        ...
+                    }
+                },
+                ...
+            ]
         }
     }
-}
-```
+}```
 
 Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR`, in ***messages*** findet sich ein Array-Eintrag `ERR_INVALID_FIELDS` und in ***data*** eine detaillierte Liste der fehlerhaften Felder. Beispiel:
 
-```javascript
+```json
 {
     "status": "ERROR",
     "messages": ["ERR_INVALID_FIELDS"],
@@ -249,7 +294,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ### POST-Daten
 
-```javascript
+```json
 {
     "product": "137",
     "weight_real" : 59.6,
@@ -267,7 +312,7 @@ Gültige Werte:
 
 Im Response wird die Produkt-ID des erzeugten Eintrags geliefert.
 
-```javascript
+```json
 {
     "status": "OK",
     "messages": [],
@@ -281,7 +326,7 @@ Im Response wird die Produkt-ID des erzeugten Eintrags geliefert.
 
 Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR`, in ***messages*** findet sich ein Array-Eintrag `ERR_INVALID_FIELDS` und in ***data*** eine detaillierte Liste der fehlerhaften Felder. Beispiel:
 
-```javascript
+```json
 {
     "status": "ERROR",
     "messages": ["ERR_INVALID_FIELDS"],
