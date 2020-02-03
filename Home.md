@@ -16,10 +16,11 @@ Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir v
 * [API-Funktionen: Produkte](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Produkte)
 * [API Funktionen: Hersteller](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Hersteller)
 * [API Funktionen: Kategorien](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Kategorien)
+* [API Funktionen: Suche](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Suche)
 
 ## Authentifizierung
 
-Die Authentifizierung geschieht über ein Token, welches in den Headerdaten des HTTP-Requests mitgeschickt werden muss. 
+Die Authentifizierung geschieht über ein Token, welches in den Headerdaten des HTTP-Requests mitgeschickt werden muss.
 
 Der Request-Header für das Token lautet `api-token`.
 
@@ -66,7 +67,7 @@ if (false === $result) {
     throw new RuntimeException('ERR_CURL_REQUEST_FAILED');
 }
 
-$parsed_result = json_decode($result);
+$parsed_result = json_decode($result, true, 512, JSON_THROW_ON_ERROR);
 
 if (null === $parsed_result) {
     throw new RuntimeException('ERR_CANNOT_DECODE_RESPONSE');
@@ -75,10 +76,6 @@ if (null === $parsed_result) {
 print_r($parsed_result);
 ```
 
-## Rate-Limiting
-
-Noch nicht.
-
 ## Datenformat
 
 Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls in JSON erwartet.
@@ -86,8 +83,6 @@ Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls
 ## URLs
 
 **Info:** Die Gewichtsdatenbank auf rennrad-news.de bietet die selben API-Funktionen. In den URLs muss lediglich `mtb-news.de` durch `rennrad-news.de` ersetzt werden.
-
-**Info:** Die API-Funktionen sind mit HTTP und HTTPS erreichbar. HTTPS ist zu bevorzugen.
 
 Die API-Funktionen können folgendermaßen angesprochen werden:
 
