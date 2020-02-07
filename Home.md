@@ -17,6 +17,7 @@ Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir v
 * [API Funktionen: Hersteller](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Hersteller)
 * [API Funktionen: Kategorien](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Kategorien)
 * [API Funktionen: Suche](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Suche)
+* [API Funktionen: Benutzer](https://github.com/mtb-news/Gewichte-API/wiki/API-Funktionen:-Benutzer)
 
 ## Authentifizierung
 
