@@ -90,29 +90,30 @@ Produkte können als Liste abgerufen werden. Es gibt verschiedene Produktlisten:
 * `/api/v1/products/category/<ID>.json`
 * `/api/v1/products/manufacturer/<ID>.json`
 * `/api/v1/products/user/<ID>.json`
-* ***TODO:*** `/api/v1/products/all.json`			
+* ***TODO:*** `/api/v1/products/all.json`
 
 Hierbei muss `<ID>` durch die jeweilige ID ersetzt werden.
-	
+
 ### GET-Parameter
 
-n/a
-
-***TODO:*** Paginierung (Limit, Offset)
+* `limit` - Anzahl der Einträge begrenzen (Default: 20 Einträge, Maximum: 100 Einträge)
+* `from` - Offset für Paginierung (wie viele Einträge bei der Ausgabe überspringen; Default: 0)
+* `sort` - Feld welches sortiert werden soll (mögliche Werte: `name`, `date`; Default: `name`)
+* `direction` - Sortierrichtung
 
 ### Beispielausgabe
 
-Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategorie" und "Benutzer" zwei Einträge: zum einen die Produktliste, zum anderen den Datensatz der die jeweilige Liste definiert (also die Kategorie-, Hersteller- oder Benutzerdaten). Das folgende Beispiel enthält die Kategoriedaten. Für die Liste aller Produkte enthält das `data`-Segment als einzigen Eintrag nur die Produktliste.
+Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategorie" und "Benutzer" zwei Einträge: zum einen die Produktliste, zum anderen den Datensatz, welcher die jeweilige Liste definiert (also die Kategorie-, Hersteller- oder Benutzerdaten). Das folgende Beispiel enthält die Kategoriedaten. Für die Liste aller Produkte enthält das `data`-Segment als einzigen Eintrag nur die Produktliste.
 
 ```json
 {
     "status": "OK"
-    "messages": [], 
+    "messages": [],
     "data": {
         "category": {
-            "id": "75", 
+            "id": "75",
             "title": "Flasche"
-        }, 
+        },
         "products": [
             {
                 "product": {
@@ -125,54 +126,54 @@ Das `data`-Segment des Response enthält für die Listen "Hersteller", "Kategori
                     "url": "http://gewichte.mtb-news.de/product-1127/tune-flasche-wasserflasche",
                     "images": [
                         {
-                            "id": "1313", 
+                            "id": "1313",
                             "urls": {
                                 "large": {
-                                    "height": 505, 
-                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/large_tune_750ml_WaFla.JPG", 
+                                    "height": 505,
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/large_tune_750ml_WaFla.JPG",
                                     "width": 600
-                                }, 
+                                },
                                 "medium": {
-                                    "height": 421, 
-                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/medium_tune_750ml_WaFla.JPG", 
+                                    "height": 421,
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/medium_tune_750ml_WaFla.JPG",
                                     "width": 500
-                                }, 
+                                },
                                 "micro": {
-                                    "height": 84, 
-                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/micro_tune_750ml_WaFla.JPG", 
+                                    "height": 84,
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/micro_tune_750ml_WaFla.JPG",
                                     "width": 100
-                                }, 
+                                },
                                 "thumb": {
-                                    "height": 168, 
-                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/thumb_tune_750ml_WaFla.JPG", 
+                                    "height": 168,
+                                    "url": "http://gewichte.mtb-news.de/img/c7/e1/02/c7e102d774d34558efa1850a81be51e1741b5ee8/thumb_tune_750ml_WaFla.JPG",
                                     "width": 200
                                 }
-                            }, 
+                            },
                             "user": {
-                                "id": "195652", 
+                                "id": "195652",
                                 "name": "Fujisan"
-                            }, 
+                            },
                             "weight": "90.50"
                         }
-                    ], 
-                    "link": "http://www.tune.de/", 
+                    ],
+                    "link": "http://www.tune.de/",
                     "manufacturer": {
-                        "id": "345", 
+                        "id": "345",
                         "name": "Tune"
-                    }, 
-                    "name": "Wasserflasche", 
-                    "size": "750ml", 
+                    },
+                    "name": "Wasserflasche",
+                    "size": "750ml",
                     "user": {
-                        "id": "195652", 
+                        "id": "195652",
                         "name": "Fujisan"
-                    }, 
-                    "weight_average": "90.50", 
-                    "weight_claimed": "94.00", 
+                    },
+                    "weight_average": "90.50",
+                    "weight_claimed": "94.00",
                     "year": "2009"
                 }
             }
         ]
-    }, 
+    },
 }
 ```
 
